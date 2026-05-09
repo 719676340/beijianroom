@@ -1,0 +1,43 @@
+# Python
+__pycache__/
+*.py[cod]
+*.so
+*.egg-info/
+dist/
+build/
+*.egg
+
+# Virtual environment
+venv/
+.venv/
+env/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Database (generated at runtime)
+backend/instance/app.db
+
+# Uploaded model files (large binary)
+backend/instance/models/*.pt
+backend/instance/models/model_meta.json
+
+# User uploaded photos
+backend/instance/photos/*.jpg
+
+# Face recognition data
+backend/instance/faces/*.jpg
+
+# Frontend
+frontend/node_modules/
+frontend/dist/
+
+# Test cache
+.pytest_cache/
