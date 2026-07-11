@@ -27,6 +27,8 @@ backend/instance/app.db
 
 # Uploaded model files (large binary)
 backend/instance/models/*.pt
+# ... but track the trained model explicitly
+!backend/instance/models/best.pt
 backend/instance/models/model_meta.json
 
 # User uploaded photos
